@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.wrapper {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.row {
+  border: 2px solid #000;
+  padding: 20px;
+  margin-bottom: 30px;
+
+  display: flex;
+  align-items: center;
+}
+
+.row-top {
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.row-bottom {
+  justify-content: space-between;
+}
+
+.box {
+  width: 80px;
+  height: 80px;
+  border: 2px solid #000;
+}
